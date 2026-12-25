@@ -1,0 +1,28 @@
+/* Design tokens. Change a value here and every screen follows. */
+:root{
+  /* Brand: sampled from the MedleyMed logo */
+  --navy:#2D3690; --indigo:#342A8A; --blue:#146EAF; --azure:#06A3CA; --teal:#18B4CC;
+  /* Working shades of those hues */
+  --navy-deep:#1E2568; --link:#11609B; --aqua:#5CD6E6; --sky:#E4F3F9; --navy-tint:#E6EAF7; --on-navy:#DCEBFA; --accent:#2D3690; --tile-a:#DDF4F9; --tile-b:#E6EAF9; --glyph:#FFFFFFB3;
+  /* Neutrals, cooled towards the navy */
+  --ink:#131836; --muted:#525B78; --bg:#F4F7FB; --surface:#FFFFFF; --sunken:#E5EAF3; --line:#E2E8F1; --field-line:#7F8AA8;
+  /* Status: always paired with an icon or a word */
+  --green:#167347; --green-tint:#E0F4E8; --amber:#8A5000; --amber-tint:#FFF0D4; --red:#B42335; --red-tint:#FDE9EC;
+  /* Type */
+  --font:'Plus Jakarta Sans','Noto Sans Devanagari','Kohinoor Devanagari','Nirmala UI',system-ui,sans-serif;
+  /* Eight sizes only: 11 (tabs) 12 14 16 20 24 32 40. Three weights: 500 600 700. */
+  --t-display:700 40px/1.1 var(--font); --t-figure:700 32px/1.1 var(--font); --t-title:700 24px/1.2 var(--font); --t-section:700 20px/1.3 var(--font); --t-heading:700 16px/1.3 var(--font);
+  --t-body:500 14px/1.5 var(--font); --t-label:700 14px/1.35 var(--font); --t-small:500 12px/1.45 var(--font); --t-tag:700 12px/1.25 var(--font);
+  /* Space: 4 px base */
+  --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:20px; --s6:24px; --s8:32px;
+  /* Shape */
+  /* Four shapes: control, card, sheet, pill */
+  --r-field:16px; --r-tile:16px; --r-card:24px; --r-sheet:32px; --r-pill:999px;
+  /* Elevation */
+  --e-card:0 1px 2px #1e25680d,0 8px 24px -6px #1e256814; --e-hero:0 18px 32px -14px #1e256880; --e-float:0 10px 30px -4px #1e25683d;
+  /* Motion: spring for things that arrive, ease for things that move. Nothing longer than 700 ms, except the splash. */
+  --spring:linear(0,.009,.035 2.1%,.141,.281 6.7%,.723 12.900%,.938 16.700%,1.017,1.077,1.121,1.149 24.300%,1.159,1.163,1.161,1.154 29.900%,1.129 32.800%,1.051 39.600%,1.017 43.100%,.991,.977 51%,.974 53.800%,.975 57.100%,.997 69.800%,1.003 76.900%,1.004 83.800%,1);
+  --ease:cubic-bezier(.2,.8,.2,1); --fast:.18s; --base:.42s; --slow:.7s;
+  /* Touch */
+  --touch:44px; --control:56px;
+}

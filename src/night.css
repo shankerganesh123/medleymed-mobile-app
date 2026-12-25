@@ -1,0 +1,57 @@
+/* ===== Dark mode. Same components, second set of values. ===== */
+.phone.night{color-scheme:dark;
+  --navy:#4C5AD8;--accent:#B4C0FF;--navy-deep:#232B66;--link:#86D3F7;--blue:#5CC8EE;--sky:#17324C;--navy-tint:#29315F;--azure:#23B5DA;
+  --ink:#EEF1FC;--muted:#AAB4D3;--bg:#0C1026;--surface:#181D3B;--sunken:#262D52;--line:#2C335B;--field-line:#7480AE;
+  --green:#66DBA0;--green-tint:#13382B;--amber:#FFC56B;--amber-tint:#3B2C10;--red:#FF95A2;--red-tint:#431D29;--tile-a:#15384A;--tile-b:#272E5C;--glyph:#ffffff1f;
+  --e-card:0 1px 2px #0000004d,0 10px 24px -10px #00000080;--e-float:0 14px 34px -8px #000000b3}
+/* Light islands: paper, QR codes, and pieces that sit on a bright fill */
+.night :is(.ticket,.card:has(.qr),.btn .go,.btn .chip,.btn.aqua,.btn.white,.count,.chip3,.header .avatar){color-scheme:light;
+  --navy:#2D3690;--accent:#2D3690;--link:#11609B;--blue:#146EAF;--sky:#E4F3F9;--navy-tint:#E6EAF7;--azure:#06A3CA;--ink:#131836;--muted:#525B78;--surface:#fff;--sunken:#E5EAF3;--line:#E2E8F1;
+  --green:#167347;--green-tint:#E0F4E8;--amber:#8A5000;--amber-tint:#FFF0D4;--red:#B42335;--red-tint:#FDE9EC}
+.night :is(.ticket,.card:has(.qr)){color:var(--ink)}
+.night .btn.primary:not(:disabled){background:linear-gradient(180deg,#5764E0,#4350CB);box-shadow:0 12px 24px -12px #000000b3}
+.night .btn:disabled .go,.night .btn:disabled .chip{background:#363E6B;color:#B9C2DF}
+.night .hero,.phone.night.bleed .content>.hero{background:linear-gradient(160deg,#222E80 0,#1B2368 48%,#141A4C 100%);box-shadow:0 22px 40px -22px #000}
+.phone.night.bleed .screen::before{background:linear-gradient(100deg,#262F86,#164C86)}
+.phone.night.wash{background:radial-gradient(90% 260px at 100% 0,#17496380 0,#17496300 100%),radial-gradient(80% 240px at 0 0,#33307a80 0,#33307a00 100%),var(--bg)}
+.night.wash .iconbtn,.night.coded .iconbtn{background:#2A3160}
+.night .avatar:not(.header *){background:linear-gradient(135deg,#1C78B5,#4350CB)}
+.night .pick.on,.night .method button.on{background:linear-gradient(100deg,#252D60,#1B2145);box-shadow:inset 0 0 0 2px #7C8AF5}
+.night .pick input{background-color:#10152F}.night .pick input:checked{background-color:var(--navy);border-color:#7C8AF5}.night .pick input.switch{background-color:#5A648F}.night .pick input.switch:checked{background-color:var(--navy)}
+.night .seg button.on{background:#3A4482;color:#fff}
+.night .notice{color:#A9DDF6}.night .notice.good{color:var(--green)}.night .notice.warn{color:#FFD28C}.night .notice.bad{color:#FFB0BA}
+.night .tag.aqua:not(.hero *){background:#14404F;color:#93E5F1}
+.night .step::before{border-left-color:#424B7C}.night .step.done::before{border-color:var(--green)}.night .node{box-shadow:inset 0 0 0 1.5px #6B76A6}.night .step.now .node{box-shadow:0 0 0 4px #4c5ad84d}
+.night :is(.medal.good,.step.done .node,.valid,.medal.bad,.step.fail .node){color:#0A1F18}
+.night .toast{background:#EEF1FC;color:#131836}
+.night .tabbar{box-shadow:0 14px 34px -8px #000}.night .tabbar::after{background:#1D2347;box-shadow:inset 0 0 0 1px #2F3766}
+.night .dark-strip{background:#222A62}.night .dark-strip .sub{color:#C5CDEB}
+.night .demo-hint,.night .btn.demo{border-color:#5F6A98}.night .field input::placeholder{color:#97A2C8}
+.night .stopdots i,.night .minibar{background:#ffffff2b}.night .stopdots .on,.night .minibar i{background:#8FA0FF}.night .stopdots .next{background:none;box-shadow:inset 0 0 0 1.500px #8FA0FF}.night :is(.stat,.quick){box-shadow:inset 0 0 0 1px #ffffff14,0 18px 32px -20px #000}
+.night .gauge .rail{stroke:#2F3768}
+.night .looks .on{box-shadow:inset 0 0 0 2px #7C8AF5}
+
+/* Splash and login at night: moon, stars, headlights */
+.phone.night.splash{background:linear-gradient(180deg,#131B49 0,#10163A 55%,#0C1026 100%)}
+.night .glow i:nth-child(1){background:#136E8C}.night .glow i:nth-child(2){background:#3B2F96}.night .glow i:nth-child(3){background:#12586F}
+.night .orbit i{border-color:#ffffff26}.night .orbit i:nth-child(1){background:#ffffff14}.night .orbit i:nth-child(n+2){border-color:#ffffff17}
+.night .loadbar{background:#ffffff2b}.night .loadbar i{background:linear-gradient(90deg,#7C8AF5,#5CD6E6)}
+.night :is(.launchfoot,.landbar) .logo{background:#fff;border-radius:16px;box-sizing:content-box;padding:9px 14px}.night .landbar .logo{padding:7px 10px;border-radius:12px}.night .landbar{padding-left:14px}
+.phone.night.welcome{background:linear-gradient(180deg,#0D143A 0,#1D2C68 34%,#2B3E80 60%)}
+.night .scene::before{background:radial-gradient(circle at 50% 62%,#5C78CC99 0,#5c78cc00 58%)}
+.night .scene::after{content:'';position:absolute;left:0;top:0;width:3px;height:3px;border-radius:50%;color:#fff;box-shadow:34px 78px 0 0,96px 104px 0 -.5px,150px 70px 0 -.5px,214px 96px 0 0,262px 74px 0 -.6px,352px 128px 0 -.3px,18px 146px 0 -.6px,300px 118px 0 -.7px;opacity:.75}
+.night .cloud{background:#7F90CC;opacity:.28}
+.night .cloud.b{width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 36% 34%,#fff 0,#F3EBCB 60%,#DCD0A4 100%);opacity:1;filter:none;box-shadow:0 0 34px 6px #f3ebcb59;transform:none;animation:none!important;left:auto!important;right:44px}.night .cloud.b::before{display:none}
+.night .city .shop{filter:brightness(.88)}.night .city .van .nod::after{content:'';position:absolute;left:81%;top:63%;width:34%;height:22%;border-radius:50%;background:radial-gradient(closest-side,#FFF0B3cc,#fff0b300);transform:rotate(12deg)}
+.night .lang2{background:#ffffff24}.night .lang2 button{color:#D5DCF6}.night .lang2 .on{color:#fff}
+.phone.night.welcome .sheet{background:radial-gradient(75% 60% at 100% 0,#17405a 0,#17405a00 100%),radial-gradient(70% 60% at 0 100%,#2A2766 0,#2a276600 100%),#141937;box-shadow:0 -1px 0 #ffffff1f,0 -20px 44px -20px #000}
+.night .phonefield .line,.night .otpcard .otp input{background:#222955;box-shadow:inset 0 0 0 1px #4A5590}.night .phonefield .pre{background:#333C74}
+.night .phonefield .line:focus-within,.night .otpcard .otp input:focus,.night .otpcard .otp .filled{background:#10152F;box-shadow:inset 0 0 0 2px #7C8AF5}
+.night .phonefield .line:focus-within,.night .otpcard .otp input:focus{box-shadow:inset 0 0 0 2px #7C8AF5,0 0 0 4px #5cd6e640}
+.night.right .otpcard .otp input{background:var(--green-tint);box-shadow:inset 0 0 0 2px var(--green)}
+.night.wrong .otpcard .otp input:not(:focus):not(.filled){box-shadow:inset 0 0 0 2px var(--red)}
+
+.night .otpcard .attempts{background:#222955}.night .otpcard .attempts.low{background:var(--amber-tint)}.night .attempts.low,.night .attempts.low b{color:#FFD28C}.night .pips i{background:#6B4753}.night .pips .on{background:var(--green)}
+
+.night .arc circle:not(.on){stroke:#ffffff26}.night .arc .on{stroke:var(--aqua)}.night .disc{background:#222B62;box-shadow:inset 0 0 0 1px #ffffff1f,0 24px 44px -20px #000}.night :is(.key,.tick){stroke:#222B62}
+.night.right .arc .on{stroke:var(--green)}.night.wrong .arc circle{stroke:var(--red)}
